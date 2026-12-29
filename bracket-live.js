@@ -1,5 +1,5 @@
 // GERADO AUTOMATICAMENTE por gerar_bracket.js — NÃO editar à mão.
-// Fonte: football-data.org. 2026-12-29T16:18:23.821Z
+// Fonte: football-data.org. 2026-12-29T22:15:23.555Z
 window.BRACKET_LIVE = {
   groups: {
   "A": [
